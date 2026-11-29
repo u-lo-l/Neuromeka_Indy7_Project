@@ -2,7 +2,9 @@
 
 ## 시연 영상
 
-[Indy7 젠가 도미노 시연 영상 보기](Nuromeka_Jenga.mp4)
+[Indy7 젠가 도미노 시연 영상 보기 (네이버 MYBOX)](https://naver.me/Ix0YR9YX)
+
+[영상 파일 보기 (GitHub)](Nuromeka_Jenga.mp4)
 
 - ***step0 : 상수 정의***
     
