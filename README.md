@@ -1,5 +1,9 @@
 # JengaDomino
 
+## 시연 영상
+
+[Indy7 젠가 도미노 시연 영상 보기](Nuromeka_Jenga.mp4)
+
 - ***step0 : 상수 정의***
     
     젠가를 놓기 위한 tool의 높이 : TOOL_PLACE_HEIGHT = 0.1095
