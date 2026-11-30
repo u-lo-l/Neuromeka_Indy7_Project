@@ -4,9 +4,9 @@ Neuromeka Indy7을 활용해 젠가 블록을 일정 간격으로 배치하고 �
 
 ## 시연 이미지
 
-![Indy7 placing jenga block](images/indy7_jenga_01.png)
+![Indy7 placing jenga block](images/indy7_jenga_01.jpg)
 
-![Indy7 domino path completed](images/indy7_jenga_02.png)
+![Indy7 domino path completed](images/indy7_jenga_02.jpg)
 
 ## 시연 영상
 
