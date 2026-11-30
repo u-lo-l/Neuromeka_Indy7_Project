@@ -4,8 +4,6 @@
 
 [Indy7 젠가 도미노 시연 영상 보기 (네이버 MYBOX)](https://naver.me/Ix0YR9YX)
 
-[영상 파일 보기 (GitHub)](Nuromeka_Jenga.mp4)
-
 - ***step0 : 상수 정의***
     
     젠가를 놓기 위한 tool의 높이 : TOOL_PLACE_HEIGHT = 0.1095
