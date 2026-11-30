@@ -8,6 +8,8 @@ Neuromeka Indy7을 활용해 젠가 블록을 일정 간격으로 배치하고 �
   <img src="images/indy7_jenga_01.jpg" width="48%" />
   <img src="images/indy7_jenga_02.jpg" width="48%" />
 </p>
+## 시연 영상
+[시연 영상 보기 (Google Drive)](https://drive.google.com/file/d/1AyFLS2cDjpbiYBdkUkGheMldyJzOzXks/view?usp=sharing)
 
 
 ## 프로젝트 개요
